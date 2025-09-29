@@ -1,0 +1,5 @@
+{
+  "name": "BAO AI",
+  "description": "Tải lên hình ảnh nhân vật và hình ảnh sản phẩm, và để AI tạo ra một hình ảnh nhân vật đang sử dụng sản phẩm. Được cung cấp bởi mô hình nano-banana của Gemini.",
+  "requestFramePermissions": []
+}
